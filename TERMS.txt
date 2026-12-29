@@ -1,0 +1,26 @@
+ELO ALPHA – ĐIỀU KHOẢN SỬ DỤNG VÀ CHÍNH SÁCH QUYỀN RIÊNG TƯ
+(Bản nháp, cần luật sư rà soát trước khi phát hành)
+Đơn vị phát hành: [TÊN/PHÁP NHÂN] – Liên hệ: [EMAIL] – Ngày hiệu lực: [NGÀY]
+
+1. DỊCH VỤ. Công cụ lưu, mã hóa, xem tài liệu cá nhân trên thiết bị của bạn. Đây là bản Alpha, có thể có lỗi.
+
+2. MASTER KEY. Bạn tự tạo và tự giữ. Chúng tôi không lưu, không cấp lại, không khôi phục. Mất Master Key và backup hợp lệ thì mất dữ liệu.
+
+3. TRÁCH NHIỆM CỦA BẠN. Giữ bản sao file .elo; bảo vệ thiết bị, khóa và backup; chỉ lưu dữ liệu bạn có quyền xử lý. Không dùng ứng dụng cho hành vi trái pháp luật.
+
+4. DỮ LIỆU CÁ NHÂN. Mặc định dữ liệu chỉ xử lý trên thiết bị, không có analytics. Khi bạn kết nối Google Drive hoặc Dropbox, máy chủ Cloudflare Worker chỉ xử lý mã đăng nhập OAuth và chuyển token truy cập về trình duyệt, không nhận tài liệu. File .elo đã mã hóa được gửi thẳng tới nhà cung cấp bạn chọn; dữ liệu có thể được lưu ngoài Việt Nam và chịu chính sách riêng của họ. Tài liệu plaintext và Master Key không được gửi đi.
+
+5. QUYỀN CỦA BẠN. Đối với dữ liệu chúng tôi xử lý (nếu có): được biết, đồng ý hoặc rút lại đồng ý, truy cập, chỉnh sửa, xóa, hạn chế hoặc phản đối xử lý, khiếu nại, khởi kiện và yêu cầu bồi thường theo pháp luật.
+
+6. PHÁP LUẬT ÁP DỤNG.
+- Việt Nam: Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15; Nghị định 356/2025/NĐ-CP; Luật An ninh mạng số 116/2025/QH15; Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15; Luật Giao dịch điện tử số 20/2023/QH15.
+- Người dùng tại EU/EEA: Quy định (EU) 2016/679 (GDPR), trong phạm vi áp dụng.
+- Người dùng nơi khác: quyền bắt buộc theo luật nơi cư trú không bị hạn chế bởi điều khoản này.
+
+7. TRẺ EM. Người chưa đủ tuổi tự đồng ý theo pháp luật cần có sự đồng ý của cha mẹ hoặc người giám hộ.
+
+8. BẢO MẬT VÀ GIỚI HẠN. Không bảo mật nào tuyệt đối. Không bảo vệ được khi thiết bị nhiễm mã độc, trình duyệt bị xâm nhập hoặc khóa bị lộ. Ứng dụng cung cấp "nguyên trạng"; trách nhiệm được giới hạn trong phạm vi pháp luật cho phép, không loại trừ trách nhiệm mà luật không cho phép loại trừ.
+
+9. SỞ HỮU. Tài liệu của bạn thuộc về bạn. Mã nguồn và thương hiệu ELO Alpha thuộc đơn vị phát hành, trừ thành phần mã nguồn mở theo giấy phép riêng.
+
+10. THAY ĐỔI VÀ TRANH CHẤP. Thay đổi quan trọng được thông báo trước. Tranh chấp ưu tiên thương lượng; nếu không thành, giải quyết tại cơ quan có thẩm quyền của Việt Nam, không ảnh hưởng quyền của người tiêu dùng theo luật bắt buộc.
